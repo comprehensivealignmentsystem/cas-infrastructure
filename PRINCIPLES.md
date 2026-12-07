@@ -6,4 +6,5 @@
 - Non-authoritative (supports existing legal systems, does not replace them)
 - Attribution-preserving
 - Explicit commercial pathways
-- Built for institutional adoption
+- Designed for institutional adoption
+- Human Authority retained 
