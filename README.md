@@ -20,6 +20,11 @@ Prior art and architecture by Ryan Anthony Gelsi
 CAS Technologies Australia
 
 ## Licence
-This repository is proprietary and governed by the CAS Version 2 Licence.  
-All rights reserved.  
-Contact: CAStechnologiesAU@proton.me
+
+This repository is proprietary and governed by the **CAS Version 2 Licence** and the **CAS Commercial Terms**.
+
+All rights reserved.
+
+No commercial use, reproduction, adaptation, or distribution is permitted without a formal written licence agreement from the copyright holder.
+
+For licensing enquiries: CAStechnologiesAU@proton.me
