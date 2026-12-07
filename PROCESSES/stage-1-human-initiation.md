@@ -6,4 +6,4 @@ A human initiator defines:
 - The intended scope and boundaries
 - Initial legal and institutional considerations
 
-Output: Clear project brief ready for regional structuring.
+Output: A clear project brief ready for regional structuring and commercial discussion.
