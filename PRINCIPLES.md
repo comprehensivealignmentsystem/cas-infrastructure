@@ -1,4 +1,4 @@
-# CAS infrastructure Core Principles
+ # CAS infrastructure Core Principles
 
 - Modular by design
 - Regionally sovereign
@@ -7,4 +7,6 @@
 - Attribution-preserving
 - Explicit commercial pathways
 - Designed for institutional adoption
-- Human Authority retained 
+- Human authority retained
+- Inclusive international design with strong pathways for Australian participation
+- Compatible with democratic governance and long-horizon coordination
