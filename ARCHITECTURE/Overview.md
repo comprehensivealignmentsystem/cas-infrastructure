@@ -1,6 +1,6 @@
 # Architecture Overview
 
-CAS Infrastructure is a modular coordination layer designed to support regionally sovereign governance of complex systems, with a primary focus on AI and institutional coordination.
+CAS Infrastructure is a modular coordination layer designed to support regionally sovereign governance of complex systems, with particular application to AI systems, institutional coordination, and cultural preservation.
 
 ## Core Proposition
 
@@ -13,14 +13,15 @@ CAS provides an architectural framework that allows institutions and regions to 
 - Regionally sovereign
 - Scale-invariant
 - Attribution-preserving
-- Non-authoritative (supports existing legal and institutional systems)
+- Non-authoritative (supports existing legal and institutional systems rather than replacing them)
 - Commercially structured
 - Human authority retained
+- Inclusive international design with strong pathways for Australian participation
 
 ## Relationship to Modules
 
-Individual modules (such as Southern Ark) are concrete implementations that sit within the CAS architectural framework. Each module can be adapted by a region or institution while remaining consistent with the overall architecture.
+Individual modules (such as Southern Ark) are concrete implementations that sit within the CAS architectural framework. Each module can be adapted by a region or institution while remaining consistent with the overall architecture and commercial terms.
 
 ## Design Intent
 
-CAS is intended to provide a clean, interoperable spine that organisations can adopt without being required to abandon existing legal, technical, or commercial systems.
+CAS is intended to provide a clean, interoperable spine that organisations can adopt without being required to abandon existing legal, technical, or commercial systems. It prioritises shared economic growth, strengthened institutional relationships, and practical pathways for responsible coordination.
