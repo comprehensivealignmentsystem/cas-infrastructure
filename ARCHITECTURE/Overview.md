@@ -1,10 +1,26 @@
-# CAS Architecture Overview
+# Architecture Overview
 
-CAS functions as a modular coordination layer.  
-It enables regions and institutions to define and operate their own governance modules while maintaining interoperability, clear attribution, and respect for existing legal systems.
+CAS Infrastructure is a modular coordination layer designed to support regionally sovereign governance of complex systems, with a primary focus on AI and institutional coordination.
 
-Key properties:
-- Regional modules can be private or shared
-- Legal and regulatory systems remain primary
-- Commercial hosting and stewardship rights are explicit
-- Designed to scale from local to international use
+## Core Proposition
+
+Intelligence, processing capability, and execution authority should be structurally separable.  
+CAS provides an architectural framework that allows institutions and regions to define constraints, attribution, escalation pathways, and commercial terms while retaining local authority.
+
+## Key Characteristics
+
+- Modular by design
+- Regionally sovereign
+- Scale-invariant
+- Attribution-preserving
+- Non-authoritative (supports existing legal and institutional systems)
+- Commercially structured
+- Human authority retained
+
+## Relationship to Modules
+
+Individual modules (such as Southern Ark) are concrete implementations that sit within the CAS architectural framework. Each module can be adapted by a region or institution while remaining consistent with the overall architecture.
+
+## Design Intent
+
+CAS is intended to provide a clean, interoperable spine that organisations can adopt without being required to abandon existing legal, technical, or commercial systems.
